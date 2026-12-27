@@ -32,6 +32,17 @@ Set `ANTHROPIC_API_KEY` to enable Anthropic-assisted highlight selection.
 You may instead set `COOKIES_BROWSER` to a supported browser name.
 Do not commit a browser cookie export.
 
+## Troubleshooting
+
+- **`ffmpeg not found`**: Install FFmpeg, make sure both `ffmpeg` and `ffprobe` are
+  on `PATH`, and restart the terminal before running ClipForge again.
+- **Auto mode cannot find highlights**: Auto mode needs a transcript. If the source
+  video has no available transcript, use manual timestamps instead.
+- **Highlight selection uses heuristics**: Set `ANTHROPIC_API_KEY` to enable
+  Anthropic-assisted selection. Without it, ClipForge uses its heuristic fallback.
+- **YouTube download is blocked**: For videos your account can access, set
+  `COOKIES_BROWSER` to a browser supported by yt-dlp. Never commit exported cookies.
+
 ## Development
 
 ```powershell
